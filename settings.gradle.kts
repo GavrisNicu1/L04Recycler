@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ExRecycler"
+rootProject.name = "L04Recycler"
 include(":app")
  

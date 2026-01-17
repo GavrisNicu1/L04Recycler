@@ -30,9 +30,9 @@ public class MainActivity extends AppCompatActivity {
         LinearLayoutManager layoutManager = new LinearLayoutManager(this);
         recyclerView.setLayoutManager(layoutManager);
         ProductAdapter adapter = new ProductAdapter(List.of(
-                new Product("iPhone 17", "$1000", R.drawable.iphone17, "Description for iPhone 17"),
-                new Product("iPhone 17 Pro", "$1200", R.drawable.iphone17pro, "Description for iPhone 17 Pro"),
-                new Product("iPhone 17 Pro Max", "$1400", R.drawable.iphone17promax, "Description for iPhone 17 Pro Max")
+                new Product("Cerc Laser", "2000 Euro", R.drawable.laser, "Descriere: Un cerc laser performant"),
+                new Product("Alcool Tester", "400 Euro", R.drawable.alcooltester, "Descriere: Alcool Tester "),
+                new Product("Bar Mobil", "14000 Euro", R.drawable.bar, "Descriere: Bar Mobil")
         ));
         recyclerView.setAdapter(adapter);
         recyclerView.addItemDecoration(new RecyclerView.ItemDecoration() {
